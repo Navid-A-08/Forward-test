@@ -1,32 +1,32 @@
-Forward test v1 | Thursday 2026-12-10
+Forward test v1 | Thursday 2026-12-17
 
-Last week's result (signals of 2026-12-03):
+Last week's result (signals of 2026-12-10):
 Strategy        Avg return  Hits
-Elastic net        -0.46%    1/4
-Buy & hold         -1.29%   3/10
-Momentum 12w       +1.24%   7/10
-Mean rev 1w        +0.44%   7/10
-Coin flip          -0.42%   2/10
+Elastic net        -0.74%    1/4
+Buy & hold         -2.64%   2/10
+Momentum 12w       +2.34%   8/10
+Mean rev 1w        +0.85%   6/10
+Coin flip          +0.64%   5/10
 
 Scoreboard (all weeks so far, avg of 10 markets):
 Strategy        Wks  Total   Hit%  Sharpe  t
-Elastic net       5   -3.2%   41%  -3.39 -1.05
-Buy & hold        5   -6.2%   40%  -3.63 -1.13
-Momentum 12w      5   +6.1%   62%  +4.47 +1.38
-Mean rev 1w       5   -5.7%   50%  -3.37 -1.04
-Coin flip         5   +0.2%   52%  +0.41 +0.13
+Elastic net       6   -3.9%   38%  -3.89 -1.32
+Buy & hold        6   -8.6%   37%  -4.67 -1.59
+Momentum 12w      6   +8.5%   65%  +5.59 +1.90
+Mean rev 1w       6   -4.9%   52%  -2.50 -0.85
+Coin flip         6   +0.9%   52%  +1.28 +0.44
 (Under 26 weeks: differences are mostly noise.)
 
 This week's calls (enter Thu close, exit Wed close):
 Market       EN   Mom  MRev Coin
-Gold         BUY  SELL SELL SELL
-Silver       hold SELL SELL SELL
-WTI oil      hold SELL BUY  BUY 
+Gold         BUY  SELL BUY  SELL
+Silver       BUY  SELL BUY  SELL
+WTI oil      hold SELL BUY  SELL
 Natural gas  hold BUY  SELL SELL
 Copper       BUY  SELL BUY  BUY 
-EUR/USD      hold SELL SELL SELL
-USD/JPY      hold BUY  SELL SELL
-S&P 500      BUY  SELL BUY  BUY 
+EUR/USD      hold SELL BUY  BUY 
+USD/JPY      hold BUY  SELL BUY 
+S&P 500      BUY  SELL BUY  SELL
 Nasdaq 100   BUY  SELL BUY  SELL
-Bitcoin      hold SELL SELL SELL
+Bitcoin      hold SELL BUY  SELL
 Buy & hold: BUY everything.
